@@ -44,7 +44,7 @@
 .agenda .row-trail { padding-top: 2px; }
 .more { margin-top: var(--sp-2); }
 
-.news-row { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }   /* no lead column since the by-line avatar moved inline */
+.news-row { grid-template-columns: minmax(0, 1fr); align-items: start; }   /* no lead column since the by-line avatar moved inline */
 .news-row .row-trail { line-height: 1.45; }
 .news-kind { color: var(--text-2); }
 .pinned { display: inline-flex; vertical-align: -2px; margin-right: 6px; color: var(--muted); }
@@ -632,5 +632,8 @@ main:has(.cal-layers input[value="out"]:not(:checked)) .cal-grid .layer-out { di
 .today-row .post-by { margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--text-2); flex-wrap: wrap; row-gap: var(--sp-1); }
 .today-clocks { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-2) var(--sp-6); margin-top: var(--sp-3); padding-top: var(--sp-3);
   border-top: 1px solid var(--line); font-size: var(--fs-sm); color: var(--text-2); }
-.today-clocks .label { margin-right: calc(-1 * var(--sp-2)); }
+.today-clocks-label { color: var(--muted); }
 .today-clock .mono { color: var(--text); font-weight: 500; }
+
+/* polish 2026-12-02: the date leads, the strip is a desktop overview only */
+@media (max-width: 719px) { .s-week .week { display: none; } }
